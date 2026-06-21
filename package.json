@@ -1,0 +1,13 @@
+{
+  "name": "playwright101certification",
+  "version": "1.0.0",
+  "description": "This repository is created to submit assignment for Playwright 101 certification for LTC_9540186 candidate",
+  "main": "index.js",
+  "scripts": {},
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^26.0.0"
+  }
+}
